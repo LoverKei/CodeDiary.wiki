@@ -1,1 +1,2 @@
-Welcome to the CodeDiary wiki!
+이것 저것 해보다가 쓰는 일기장.
+나중에 찾아볼려나???
