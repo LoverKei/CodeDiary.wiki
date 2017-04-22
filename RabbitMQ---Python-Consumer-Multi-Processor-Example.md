@@ -2,7 +2,7 @@
 
 ## 1 Pub , 2 MQ, 2 C model
 P ------MQ1(hello) ------ C1<br>
-       ┗MQ2(world) ------ C2<br>
+       <t>┗MQ2(world) ------ C2<br>
 
 MultiProcess use multiprocess.Lock 
 thread 와 다르게 multiprocess 를 사용할 경우, multiprocessing.Lock() 을 사용하여 동기화 한다.
