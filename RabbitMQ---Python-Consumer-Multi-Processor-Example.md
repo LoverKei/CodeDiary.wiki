@@ -1,5 +1,3 @@
-## RabbitMQ - Python Consumer Multi Processor Example
-
 ### 1-Publisher , 2-MQ , 2-Consumer model
 <pre>
 P ------MQ1(hello) ------ C1<br>
