@@ -1,9 +1,9 @@
 # RabbitMQ - Python Consumer Multi Processor Example
 
-## 1 Pub , 2 MQ, 2 C model
+## 1-Publisher , 2-MQ , 2-Consumer model
 <pre>
 P ------MQ1(hello) ------ C1<br>
-        ┗MQ2(world) ------ C2<br>
+       ┗MQ2(world) ------ C2
 </pre>
 
 MultiProcess use multiprocess.Lock 
